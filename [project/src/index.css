@@ -1,0 +1,113 @@
+.imglogo{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.divinp{
+    display: flex;
+    gap: 50px;
+}
+.inpsearch{
+    width: 300px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.category{
+    margin-top: 20px;
+}
+.login{
+    width: 150px;
+    font-size: 20px;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    margin-left: 20px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+.divfind{
+    background-color: #021934;
+    width: 100%;
+    height: 600px;
+    margin-top: 60px;
+
+}
+.textfind{
+    width: 500px;
+    padding-top: 40px;
+    padding-left: 50px;
+    font-size: 60px;
+    color: white;
+}
+.lorem{
+    width: 690px;
+    color: white;
+    padding-left: 50px;
+    font-size: 22px;
+}
+.inptype{
+    width: 400px;
+    font-size: 22px;
+    height: 40px;
+    padding-left: 20px;
+    margin-left: 50px;
+}
+.btnsave{
+    width: 100px;
+    font-size: 22px;
+    background-color: #F72585;
+    color: white;
+    height: 45px;
+    border: #F72585;
+}
+.timediv{
+    display: flex;
+    gap: 40px;
+    margin-left: 44px;
+    margin-top: 50px;
+}
+.divtotal{
+    width: 600px;
+    margin-left: 10px;
+    border-radius: 10px;
+    background-color:#E5E5E5;
+    height: 550px;
+    margin-top: 30px;
+}
+.divflex{
+    display: flex;
+}
+.review{
+    margin-left: 400px;
+    margin-top: 400px;
+}
+.trending{
+    text-align: center;
+    margin-top: 140px;
+}
+.courses{
+    display: flex;
+    margin-top: 70px;
+    justify-content:space-around;
+}
+.allbtn{
+    width: 100px;
+    border: 1px solid #F72585;
+    text-align: center;
+    background-color: #F72585;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;   
+}
+.oldPrice {
+  text-decoration: line-through;
+  color: gray;
+}
+.loginn{
+    width: 150px;
+    font-size: 20px;
+    border-radius: 20px;
+    background-color: #F72585;
+    color: white;
+    margin-left: 20px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
